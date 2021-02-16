@@ -1,0 +1,1 @@
+* Use adb root shell to attempt to execute libcrashpad_handler.so directly to see if it is compatible with the device
